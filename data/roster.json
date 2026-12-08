@@ -1,6 +1,6 @@
 {
- "version": 202,
- "updated": "2026-12-08T22:22:22.424Z",
+ "version": 203,
+ "updated": "2026-12-08T22:23:13.715Z",
  "members": [
   {
    "name": "Sgt. D. Lipscomb",
@@ -297,7 +297,7 @@
   },
   {
    "cs": "N10",
-   "name": "E. Brennan **Currently Unavailable**",
+   "name": "E. Brennan (Mod. Duty)",
    "team": "red",
    "sub": "neg",
    "role": "Negotiator",
@@ -314,9 +314,9 @@
    "carrier": "",
    "note": "",
    "mode": "sched",
-   "daysLabel": "FRI-SUN",
+   "daysLabel": "MON-THURS",
    "start": 600,
-   "end": 1830
+   "end": 1600
   },
   {
    "cs": "N12",
