@@ -1,6 +1,6 @@
 {
- "version": 201,
- "updated": "2026-12-02T16:54:58.319Z",
+ "version": 202,
+ "updated": "2026-12-08T22:22:22.424Z",
  "members": [
   {
    "name": "Sgt. D. Lipscomb",
@@ -51,8 +51,8 @@
    "end": 1800
   },
   {
-   "name": "J. Aguirre",
    "cs": "N5",
+   "name": "J. Aguirre (Mod. Duty)",
    "team": "blue",
    "sub": "neg",
    "role": "Negotiator",
@@ -67,6 +67,7 @@
     ]
    ],
    "carrier": "AT&T",
+   "note": "",
    "mode": "sched",
    "daysLabel": "MON-THURS",
    "start": 600,
