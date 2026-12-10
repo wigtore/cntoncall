@@ -1,6 +1,13 @@
 {
  "sent": [
   {
+   "block": 10,
+   "team": "Red Team",
+   "handoff": "Thu 12/10 0700",
+   "sentAt": "2026-12-10T15:01:26.050Z",
+   "id": "<d4c70333-855d-2e21-51f3-d88006d7fa0e@gmail.com>"
+  },
+  {
    "block": 9,
    "team": "Blue Team",
    "handoff": "Thu 11/26 0700",
