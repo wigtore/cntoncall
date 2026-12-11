@@ -1,6 +1,6 @@
 {
- "version": 205,
- "updated": "2026-12-11T15:29:56.117Z",
+ "version": 206,
+ "updated": "2026-12-11T15:31:21.366Z",
  "events": [
   {
    "id": "tr178759038623464",
@@ -55,6 +55,15 @@
    "location": "",
    "hosts": "Ward/Chang",
    "note": "Joint Day / Equipment and Technical Knowledge"
+  },
+  {
+   "id": "tr179700308071113",
+   "date": "2027-02-22",
+   "title": "CNT Training Day",
+   "hours": "0700-1700",
+   "location": "",
+   "hosts": "",
+   "note": ""
   },
   {
    "id": "tr179700299440193",
