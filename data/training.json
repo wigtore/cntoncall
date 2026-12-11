@@ -1,6 +1,6 @@
 {
- "version": 208,
- "updated": "2026-12-11T15:32:18.281Z",
+ "version": 209,
+ "updated": "2026-12-11T15:38:11.070Z",
  "events": [
   {
    "id": "tr178759038623464",
@@ -63,7 +63,7 @@
    "hours": "0700-1700",
    "location": "",
    "hosts": "",
-   "note": ""
+   "note": "Proficiency Testing"
   },
   {
    "id": "tr179700299440193",
