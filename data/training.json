@@ -1,6 +1,6 @@
 {
- "version": 206,
- "updated": "2026-12-11T15:31:21.366Z",
+ "version": 207,
+ "updated": "2026-12-11T15:31:47.986Z",
  "events": [
   {
    "id": "tr178759038623464",
@@ -68,6 +68,15 @@
   {
    "id": "tr179700299440193",
    "date": "2027-03-26",
+   "title": "CNT Training Day",
+   "hours": "0700-1700",
+   "location": "",
+   "hosts": "",
+   "note": ""
+  },
+  {
+   "id": "tr179700310706839",
+   "date": "2027-04-26",
    "title": "CNT Training Day",
    "hours": "0700-1700",
    "location": "",
