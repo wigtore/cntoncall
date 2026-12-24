@@ -1,6 +1,6 @@
 {
- "version": 215,
- "updated": "2026-12-24T18:44:44.319Z",
+ "version": 216,
+ "updated": "2026-12-24T18:45:02.382Z",
  "members": [
   {
    "name": "Sgt. D. Lipscomb",
@@ -298,7 +298,7 @@
   },
   {
    "cs": "N10",
-   "name": "E. Brennan (Mod. Duty)",
+   "name": "E. Brennan",
    "team": "red",
    "sub": "neg",
    "role": "Negotiator",
