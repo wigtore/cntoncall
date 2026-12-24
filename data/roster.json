@@ -1,6 +1,6 @@
 {
- "version": 212,
- "updated": "2026-12-24T18:44:05.033Z",
+ "version": 213,
+ "updated": "2026-12-24T18:44:17.685Z",
  "members": [
   {
    "name": "Sgt. D. Lipscomb",
@@ -112,8 +112,8 @@
    "end": 700
   },
   {
+   "cs": "N9",
    "name": "X. Guzman",
-   "cs": "N11",
    "team": "blue",
    "sub": "neg",
    "role": "Negotiator",
@@ -124,6 +124,7 @@
     ]
    ],
    "carrier": "T-Mobile",
+   "note": "",
    "mode": "sched",
    "daysLabel": "TUES-FRI",
    "start": 600,
